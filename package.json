@@ -35,5 +35,10 @@
   ],
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lzt02276551/dsh-liangshen.git"
+  },
+  "homepage": "https://github.com/lzt02276551/dsh-liangshen"
 }
