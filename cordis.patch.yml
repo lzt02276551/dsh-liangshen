@@ -1,0 +1,10 @@
+# dsh-liangshen — install the packaged `liangshen` agent preset on load.
+#
+# The preset directory is NOT auto-discovered by dsh: `dsh --profile` only
+# overlays the shipped presets as system roots. This host row mounts the
+# installer plugin, whose apply() copies `preset/liangshen/` (including the
+# custom .mjs plugins it references) into `$DSH_HOME/.agent-presets/liangshen/`
+# idempotently.
+- insert:
+    - id: dsh-liangshen-install
+      name: dsh-liangshen

@@ -1,0 +1,39 @@
+{
+  "name": "dsh-liangshen",
+  "version": "0.1.0",
+  "description": "Liangshen agent preset for DeepSeek Harness (dsh): Minimal two-tool trajectory anchoring, full catalog after first tool call, re-anchor after compaction; custom win32 bash with enforced timeout.",
+  "type": "module",
+  "main": "lib/index.js",
+  "files": [
+    "lib",
+    "preset",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "preset",
+    "agent",
+    "win32",
+    "trajectory"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.1"
+  }
+}

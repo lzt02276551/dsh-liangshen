@@ -1,0 +1,7 @@
+name: Liangshen Mode · 梁神模式
+description: >
+  首轮 Minimal 双工具锚定轨迹：主 Agent 与子 Agent 均只暴露 bash + str_replace_editor，
+  首次工具调用后开放完整目录，压缩后重新锚定。
+  First-turn Minimal two-tool trajectory anchoring; full catalog unlocked after
+  the first durable tool call; re-anchored after compaction.
+order: 5
