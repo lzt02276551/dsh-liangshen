@@ -1,6 +1,6 @@
 {
   "name": "dsh-liangshen",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Liangshen agent preset for DeepSeek Harness (dsh): Minimal two-tool trajectory anchoring, full catalog after first tool call, re-anchor after compaction; custom win32 bash with enforced timeout.",
   "type": "module",
   "main": "lib/index.js",

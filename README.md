@@ -15,6 +15,12 @@ Windows-capable custom `bash` tool that enforces a command timeout.
   no PTY — the official persistent bash is linux/darwin-only). It declares `timeoutMs` to the host
   `dsh-tool-call-timeout-policy` and races the abort signal, so a hung command **times out instead of
   wedging the turn**. On other platforms the official persistent-shell is used.
+- **Include-based (v0.2.0+)**: instead of forking the official `standard` composition by hand, the
+  preset **includes** the installed harness's standard `agent.cordis.yml` (via
+  `@deepseek-ai/cordis-plugin-include`) and patches only the deltas (persona, `tool-bash`,
+  `agent-instructions`, `tool-skill`). Upstream standard changes follow automatically — no manual
+  diff on every dsh upgrade. The standard path is baked into the copied preset at install time (and
+  self-healed if a dsh upgrade moves the install root).
 
 ## Install
 
